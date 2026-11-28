@@ -118,6 +118,7 @@ export const dictionary = {
     latest_jobs_desc: "Discover recently added opportunities.",
     no_active_jobs: "No active jobs yet. Check back soon.",
     recently_added: "Recently added",
+    expired_label: "Expired",
     career_insights_desc:
       "Useful information to help you make better career decisions.",
     view_all_label: "View All",
@@ -240,6 +241,7 @@ export const dictionary = {
     latest_jobs_desc: "हाल ही में जोड़े गए अवसर देखें।",
     no_active_jobs: "अभी कोई सक्रिय नौकरी नहीं है। जल्द ही देखें।",
     recently_added: "हाल ही में जोड़ी गई",
+    expired_label: "समाप्त",
     career_insights_desc:
       "बेहतर करियर निर्णय लेने में मदद के लिए उपयोगी जानकारी।",
     view_all_label: "सभी देखें",

@@ -564,6 +564,27 @@ main {
   font-size: 11px;
 }
 
+/* Jobs whose last date has passed (shown at the end of /jobs). */
+.job-item-expired {
+  background: #f8fafc;
+}
+
+.job-item-expired .job-title,
+.job-item-expired .job-company {
+  opacity: 0.7;
+}
+
+.job-expired-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .job-link,
 .article-link {
   color: var(--jobsera-blue);

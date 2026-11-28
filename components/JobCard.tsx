@@ -12,6 +12,7 @@ type JobCardProps = {
   total_vacancy?: number | null;
   last_date?: string | null;
   date?: string;
+  expired?: boolean;
   lang?: Lang;
 };
 
@@ -26,10 +27,11 @@ export default function JobCard({
   total_vacancy,
   last_date,
   date,
+  expired = false,
   lang = "en",
 }: JobCardProps) {
   return (
-    <article className="job-item">
+    <article className={expired ? "job-item job-item-expired" : "job-item"}>
       <div className="job-main">
         <span className="job-company">{organization}</span>
 
@@ -55,6 +57,8 @@ export default function JobCard({
       </div>
 
       <div className="job-side">
+        {expired && <span className="job-expired-badge">{t(lang, "expired_label")}</span>}
+
         {last_date && (
           <span className="job-date">
             {t(lang, "last_date_label")}{" "}

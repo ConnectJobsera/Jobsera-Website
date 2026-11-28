@@ -93,10 +93,14 @@ export default function PrivacyPage() {
           </p>
           <p>
             If you are located in the European Economic Area, the United
-            Kingdom or Switzerland, Jobsera serves only non-personalized ads
-            to you by default. Non-personalized ads may still use cookies
-            necessary for frequency capping, aggregated reporting and fraud
-            prevention, but are not based on your prior browsing activity.
+            Kingdom or Switzerland, you will be shown a consent message
+            provided by Google before personalized advertising or analytics
+            cookies are used. Until you make a choice, and if you decline,
+            only non-personalized ads are shown. Non-personalized ads may
+            still use cookies necessary for frequency capping, aggregated
+            reporting and fraud prevention, but are not based on your prior
+            browsing activity. You can change your choice at any time using
+            the privacy settings link shown on the website.
           </p>
         </div>
 
